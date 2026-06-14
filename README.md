@@ -1,16 +1,19 @@
-## Hi there 👋
+# Salut, je suis Walid 👋
 
-<!--
-**walid-haddadj/walid-haddadj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiant en Master Big Data, passionné par la data analysis et l'IA.
 
-Here are some ideas to get you started:
+## 🎯 En ce moment
+- M1 Big Data terminé, M2 en septembre 2026
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## 🛠️ Compétences
+- SQL / PL-SQL (Oracle)
+- Python (pandas, numpy, scikit-learn)
+- Analyse de données (ACP, clustering)
+
+## 📂 Projets
+- [Lien vers projet 1]
+- [Lien vers projet 2]
+
+## 📫 Me contacter
+- LinkedIn : [ton lien]
