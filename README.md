@@ -12,7 +12,7 @@
 - Analyse de données (ACP, clustering)
 
 ## 📂 Projets
-- [Lien vers projet 1]
+(https://github.com/walid-haddadj/projet-acp-clustering)
 - [Lien vers projet 2]
 
 ## 📫 Me contacter
